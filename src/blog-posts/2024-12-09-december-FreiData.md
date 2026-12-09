@@ -1,7 +1,7 @@
 ---
 title: "FreiData: InvenioRDM at the University of Freiburg"
 authors:
-  - jleendertse
+  - JanLeendertse
   - saragon02
   - mfenner
 date: 2024-12-09
